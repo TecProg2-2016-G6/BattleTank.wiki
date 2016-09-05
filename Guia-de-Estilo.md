@@ -1,8 +1,6 @@
-# Guia de Estilo
-
 **Linguagem do programa:** Java
 
-**IDE:** IntelliJ - JetBrains
+**IDE:** Eclipse
 
 **Cabeçalho:** Toda classe deve conter um cabeçalho com as seguintes informações:
 
