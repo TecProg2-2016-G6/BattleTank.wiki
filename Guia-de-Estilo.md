@@ -9,7 +9,7 @@
 
 **Comentários:** Os comentários com mais de uma linha devem ser utilizados no padrão /** ... */
 
-	Exemplo:
+Exemplo:
 		/**
 		File: VehicleOwner.java
 		Purpose: Maintain Vehicle owner's data
