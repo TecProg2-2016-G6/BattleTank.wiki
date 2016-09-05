@@ -16,17 +16,21 @@
 		*/
 
 Os comentários com apenas uma linha, ou que sejam curtos, podem utilizar o formato a seguir:
-	Exemplo:
+	
+        Exemplo:
+
 		// Empty constructor required.
 
 		OBS: Espaço logo após declarção do "//" e ponto final ao final das sentenças.
 
 Declaração de variáveis e métodos:
-	Deve-se adicionar uma quebra de linha após a declaração de alguma váriavel ou de um bloco de variáveis.
 
-	Cada linha deve ter apenas uma váriavel declarada.
+- Deve-se adicionar uma quebra de linha após a declaração de alguma váriavel ou de um bloco de variáveis.
 
-		Exemplo:
+- Cada linha deve ter apenas uma váriavel declarada.
+
+	Exemplo:
+
 		opcao = Integer.parseInt(sc.nextLine());
 
 		switch(opcao){
@@ -34,20 +38,22 @@ Declaração de variáveis e métodos:
                 }
 
 
-
 Idioma de variáveis, métodos, comentários e classes: Inglês
 
 Padrão de nomes e váriveis: CamelCase
 
-Nomes de Método: deve conter verbo.
+Nomes de Método: Deve conter verbo.
 
 Nomes de Classes: Substantivos
-	Exemplo:
-	RegisterData
-	VehicleOwner
+	
+        Exemplo:
+
+	        RegisterData
+	        VehicleOwner
 
 O uso das chaves deve seguir o seguinte padrão:
-	Exemplo:
+	
+        Exemplo:
 
 		public void setName(String name){
 				this.name = name;
@@ -57,23 +63,27 @@ O uso das chaves deve seguir o seguinte padrão:
 Operadores: Deve conter espaço antes e depois de operadores.
 
 	Exemplo 1:
+
 		int hasCar = 0;
 
 	Exemplo 2:
+
 		for(int i = 0; i < ownersList.size(); i++) 
 
         Exceção: O uso dos operadores ++, --, +=, *=... não terá espaço entre eles.
 
 Quebra de Linhas: Não haverá duas quebras de linhas seguidas.
 
-	Funções: Deve conter quebra de linha antes e depois de sua declaração.
+- Funções: Deve conter quebra de linha antes e depois de sua declaração.
+
 	Exemplo:
 
-	Classes: Antes e após sua declaração inicial.
+- Classes: Antes e após sua declaração inicial.
 
-	Variável: A variáveis serão declaradas uma em cada linha, formando um bloco de declaração, e após esse haverá uma quebra de linha.
+- Variável: A variáveis serão declaradas uma em cada linha, formando um bloco de declaração, e após esse haverá uma quebra de linha.
 
 Métodos
+
 - public: Utilizar comentários no formato do javadoc.
 		/**
 		 Sets the name of the user
