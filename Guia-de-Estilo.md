@@ -19,13 +19,13 @@ Os comentários com apenas uma linha, ou que sejam curtos, podem utilizar o form
 
 		// Empty constructor required.
 
-		OBS: Espaço logo após declarção do "//" e ponto final ao final das sentenças.
+		OBS: Espaço logo após declaração do "//" e ponto final ao final das sentenças.
 
 Declaração de variáveis e métodos:
 
-- Deve-se adicionar uma quebra de linha após a declaração de alguma váriavel ou de um bloco de variáveis.
+- Deve-se adicionar uma quebra de linha após a declaração de alguma variável ou de um bloco de variáveis.
 
-- Cada linha deve ter apenas uma váriavel declarada.
+- Cada linha deve ter apenas uma variável declarada.
 
 	Exemplo:
 
@@ -58,7 +58,7 @@ O uso das chaves deve seguir o seguinte padrão:
 
 		}
 
-Operadores: Deve conter espaço antes e depois de operadores.
+Operadores: Deve conter espaço antes e depois de operadores.<br>
 Não deverá haver espaço entre os operadores ++, --, ! e o item ao qual o operador se refere.
 
 	Exemplo 1:
