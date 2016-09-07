@@ -68,7 +68,7 @@ Operadores: Deve conter espaço antes e depois de operadores.
 
 		for(int i = 0; i < ownersList.size(); i++) 
 
-        Exceção: O uso dos operadores ++, --, +=, *=... não terá espaço entre eles.
+        Exceção: O uso dos operadores !, ++, --, +=, *=... não terá espaço entre eles.
 
 Quebra de Linhas: Não haverá duas quebras de linhas seguidas.
 
