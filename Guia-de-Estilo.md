@@ -59,6 +59,7 @@ O uso das chaves deve seguir o seguinte padrão:
 		}
 
 Operadores: Deve conter espaço antes e depois de operadores.
+Não deverá haver espaço entre os operadores ++, --, ! e o item ao qual o operador se refere.
 
 	Exemplo 1:
 
