@@ -4,7 +4,9 @@
 
  **IDE:** Eclipse
 
-**Idioma Padrão:** Inglês
+ **Idioma Padrão:** Inglês
+
+ **Versão:** 0.3
 
 ##Cabeçalho
 
