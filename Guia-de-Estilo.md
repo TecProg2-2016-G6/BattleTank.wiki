@@ -4,12 +4,13 @@
 
  **IDE:** Eclipse
 
-**Idioma Padrão: ** Inglês
+**Idioma Padrão:** Inglês
 
 ##Cabeçalho
 
  Toda classe deve conter um cabeçalho com o seguinte padrão:
 
+```
 /** 
    *...
  */
