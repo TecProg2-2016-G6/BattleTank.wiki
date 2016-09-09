@@ -112,8 +112,6 @@ Exemplo:
 
 * Cada linha deve ter apenas uma variável declarada.
 
-* Dever conter espaço antes e depois dos parâmetros dos métodos
-
 Exemplo correto:
 ```
  int opcao = Integer.parseInt( sc.nextLine() );
