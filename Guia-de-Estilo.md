@@ -21,7 +21,7 @@
 		  *Purpose: Maintain Vehicle owner's data
 		  */
 
-##Comentários: 
+##Comentários
 
 Para os comentários com mais de uma linha ou cabeçalhos deve ser utilizados o seguinte padrão:
 
@@ -52,8 +52,6 @@ Os comentários curtos devem utilizar o seguinte padrão:
 * Os nomes de variáveis devem ser substantivos e seguir o padrão CamelCase
 * Deve ser atribuído valor às variáveis no momento em que são declaradas 
 * As variáveis devem possuir nome significativo
-
-Nomes de Classes: Substantivos
 	
         Exemplo correto:
 	        String vehicleOwner = "John";
@@ -63,15 +61,19 @@ Nomes de Classes: Substantivos
 
 ## Métodos
 
-* O uso das chaves deve seguir o seguinte padrão:
-	
+* Deve haver um espaço entre o parentese de fechamento dos parâmetros e a chave de inicio do método
+
+* Deve haver uma quebra entre a declaração e o inicio da escrita do método
+
+* Deve haver uma quebra de linha para o fechamento do método
+
+
         Exemplo:
 
-		public void setName (String name){
-				this.name = name;
+	public rectangle2D getBoundary2D() {
 
-		}
-
+	    return boundary2D; 
+	}
 
 ## Declaração de variáveis e métodos:
 
