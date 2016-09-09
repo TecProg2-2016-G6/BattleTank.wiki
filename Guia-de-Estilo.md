@@ -24,6 +24,22 @@ Exemplo:
   *Purpose: Maintain Vehicle owner's data
   */
 ```
+
+##Classes
+
+Devem ter nomes significativos e com letras maiúsculas
+
+Exemplo correto:
+```
+public class Explosion extends SolidObject {
+```
+
+Exemplo incorreto:
+```
+public class explosion extends solidObject {
+```
+
+
 ##Comentários
 
 Para os comentários com mais de uma linha ou cabeçalhos deve ser utilizados o seguinte padrão:
