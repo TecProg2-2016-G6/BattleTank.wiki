@@ -91,7 +91,7 @@ String v_owner;
 ```
 ## Métodos
 
-* Deve haver um espaço entre o parentese de fechamento dos parâmetros e a chave de inicio do método
+* Deve haver um espaço entre o parentese de fechamento dos parâmetros e a chave de inicio do método quando não estiverem sendo passados parâmetros
 
 * Deve haver uma quebra entre a declaração e o inicio da escrita do método
 
