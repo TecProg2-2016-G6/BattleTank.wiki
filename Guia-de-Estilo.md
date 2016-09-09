@@ -15,50 +15,62 @@
    *...
  */
 ```   
-     Exemplo:
-		/**
-		  *File: VehicleOwner.java
-		  *Purpose: Maintain Vehicle owner's data
-		  */
-
+Exemplo:
+```
+/**
+  *File: VehicleOwner.java
+  *Purpose: Maintain Vehicle owner's data
+  */
+```
 ##Comentários
 
 Para os comentários com mais de uma linha ou cabeçalhos deve ser utilizados o seguinte padrão:
 
 ```
  /** 
-   *...
- */
-```   
-     Exemplo:
-		/**
-		  *
-		  *
-		  */
 
+   *...
+
+ */
+```
+Exemplo:
+```
+   /**
+     * If medium tank is engaged with player, it will send alert to
+     * nearby tanks
+     */
+```
 Os comentários curtos devem utilizar o seguinte padrão:
 
 ```
 // Comment 
 ```  
-        Exemplo:
+Exemplo correto:
 
-		// Empty constructor required.
+```
+// Empty constructor required.
+```
 
-		OBS: Espaço logo após declaração do "//" e ponto final ao final das sentenças.
+Exemplo incorreto:
+
+```
+/* Empty constructor required. */
+```
 
 ## Variáveis
 
 * Os nomes de variáveis devem ser substantivos e seguir o padrão CamelCase
 * Deve ser atribuído valor às variáveis no momento em que são declaradas 
 * As variáveis devem possuir nome significativo
-	
-        Exemplo correto:
-	        String vehicleOwner = "John";
 
-        Exemplo incorreto: 
-                 String v_owner;
-
+Exemplo correto:
+```
+String vehicleOwner = "John";
+```
+Exemplo incorreto: 
+```
+String v_owner;
+```
 ## Métodos
 
 * Deve haver um espaço entre o parentese de fechamento dos parâmetros e a chave de inicio do método
@@ -67,14 +79,13 @@ Os comentários curtos devem utilizar o seguinte padrão:
 
 * Deve haver uma quebra de linha para o fechamento do método
 
-
-        Exemplo:
-
-	public rectangle2D getBoundary2D() {
+Exemplo:
+```
+ public rectangle2D getBoundary2D() {
 
 	    return boundary2D; 
 	}
-
+```
 ## Declaração de variáveis e métodos:
 
 * Deve-se adicionar uma quebra de linha após a declaração de alguma variável ou de um bloco de variáveis.
@@ -85,43 +96,50 @@ Os comentários curtos devem utilizar o seguinte padrão:
 
 * Dever conter espaço antes e depois dos parâmetros dos métodos
 
-	Exemplo correto:
-
-		int opcao = Integer.parseInt( sc.nextLine() );
-
-		switch( opcao ){
-                   
-                }
-
-        Exemplo incorreto:
-
-               opcao=Integer.parseInt(sc.nextLine());
-
-		switch(opcao){
-
-                }
-
-
+Exemplo correto:
+```
+ int opcao = Integer.parseInt( sc.nextLine() );
+```
+```
+ switch( opcao ){
+  .
+  .
+  .                  
+ }
+```
+Exemplo incorreto:
+```
+opcao=Integer.parseInt(sc.nextLine());
+```
+```
+switch(opcao){
+ .
+ .
+ .
+}
+```
 
 * Deve conter espaço antes e depois de operadores.
 
-        Exemplo correto:
-
-		int hasCar = 0;
-
-        Exemplo incorreto:
-
-                int hasCar=0;
+Exemplo correto:
+```
+  int hasCar = 0;
+```
+Exemplo incorreto:
+```
+ int hasCar=0;
+```
 
 * Não deverá haver espaço entre os operadores ++, --, ! e o item ao qual o operador se refere.
 
-	Exemplo correto:
-
-		for(int i = 0; i < ownersList.size(); i++) 
-
-        Exemplo incorreto:
-
-		for(int i=0; i<ownersList.size(); i ++)
+Exemplo correto:
+```
+ for(int i = 0; i < ownersList.size(); i++) 
+```
+Exemplo incorreto:
+```
+for(int i=0; i<ownersList.size(); i ++)
+```
 
 * Não haverá duas quebras de linhas seguidas.
 
