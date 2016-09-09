@@ -1,19 +1,16 @@
 # Universidade de Brasília - Campus Gama
 
- **Project Language**: Java
+ **Project Language:** Java
 
  **IDE:** Eclipse
 
-#Cabeçalho
+**Idioma Padrão: ** Inglês
 
- Toda classe deve conter um cabeçalho com as seguintes informações:
+##Cabeçalho
 
+ Toda classe deve conter um cabeçalho com o seguinte padrão:
 
-#Comentários: 
-
-Para os comentários com mais de uma linha devem ser utilizados no padrão:
-```
- /** 
+/** 
    *...
  */
 ```   
@@ -23,91 +20,110 @@ Para os comentários com mais de uma linha devem ser utilizados no padrão:
 		  *Purpose: Maintain Vehicle owner's data
 		  */
 
-Os comentários com apenas uma linha, ou que sejam curtos, podem utilizar o formato a seguir:
-	
+##Comentários: 
+
+Para os comentários com mais de uma linha ou cabeçalhos deve ser utilizados o seguinte padrão:
+
+```
+ /** 
+   *...
+ */
+```   
+     Exemplo:
+		/**
+		  *
+		  *
+		  */
+
+Os comentários curtos devem utilizar o seguinte padrão:
+
+```
+// Comment 
+```  
         Exemplo:
 
 		// Empty constructor required.
 
 		OBS: Espaço logo após declaração do "//" e ponto final ao final das sentenças.
 
-Declaração de variáveis e métodos:
+## Variáveis
 
-- Deve-se adicionar uma quebra de linha após a declaração de alguma variável ou de um bloco de variáveis.
+* Os nomes de variáveis devem ser substantivos e seguir o padrão CamelCase
+* Deve ser atribuído valor às variáveis no momento em que são declaradas 
+* As variáveis devem possuir nome significativo
 
-- Cada linha deve ter apenas uma variável declarada.
+Nomes de Classes: Substantivos
+	
+        Exemplo correto:
+	        String vehicleOwner = "John";
 
-	Exemplo:
+        Exemplo incorreto: 
+                 String v_owner;
 
-		opcao = Integer.parseInt(sc.nextLine());
+## Métodos
+
+* O uso das chaves deve seguir o seguinte padrão:
+	
+        Exemplo:
+
+		public void setName (String name){
+				this.name = name;
+
+		}
+
+
+## Declaração de variáveis e métodos:
+
+* Deve-se adicionar uma quebra de linha após a declaração de alguma variável ou de um bloco de variáveis.
+
+* A variáveis serão declaradas uma em cada linha, formando um bloco de declaração, e após esse haverá uma quebra de linha.
+
+* Cada linha deve ter apenas uma variável declarada.
+
+* Dever conter espaço antes e depois dos parâmetros dos métodos
+
+	Exemplo correto:
+
+		int opcao = Integer.parseInt( sc.nextLine() );
+
+		switch( opcao ){
+                   
+                }
+
+        Exemplo incorreto:
+
+               opcao=Integer.parseInt(sc.nextLine());
 
 		switch(opcao){
 
                 }
 
 
-Idioma de variáveis, métodos, comentários e classes: Inglês
 
-Padrão de nomes e váriveis: CamelCase
+* Deve conter espaço antes e depois de operadores.
 
-Nomes de Método: Deve conter verbo.
-
-Nomes de Classes: Substantivos
-	
-        Exemplo:
-
-	        RegisterData
-	        VehicleOwner
-
-O uso das chaves deve seguir o seguinte padrão:
-	
-        Exemplo:
-
-		public void setName(String name){
-				this.name = name;
-
-		}
-
-Não dever conter espaço antes ou depois dos parênteses, exceto se houverem operadores.<br><br>
-Operadores: Deve conter espaço antes e depois de operadores.<br>
-Não deverá haver espaço entre os operadores ++, --, ! e o item ao qual o operador se refere.
-
-	Exemplo 1:
+        Exemplo correto:
 
 		int hasCar = 0;
 
-	Exemplo 2:
+        Exemplo incorreto:
+
+                int hasCar=0;
+
+* Não deverá haver espaço entre os operadores ++, --, ! e o item ao qual o operador se refere.
+
+	Exemplo correto:
 
 		for(int i = 0; i < ownersList.size(); i++) 
 
-        Exceção: O uso dos operadores  ++, --, +=, *=... não terá espaço entre eles.
+        Exemplo incorreto:
 
-Quebra de Linhas: Não haverá duas quebras de linhas seguidas.
+		for(int i=0; i<ownersList.size(); i ++)
 
-- Funções: Deve conter quebra de linha antes e depois de sua declaração.
+* Não haverá duas quebras de linhas seguidas.
 
-	Exemplo:
 
-- Classes: Antes e após sua declaração inicial.
-
-- Variável: A variáveis serão declaradas uma em cada linha, formando um bloco de declaração, e após esse haverá uma quebra de linha.
-
-Métodos
-
-- public: Utilizar comentários no formato do javadoc.
-		/**
-		 Sets the name of the user
-		 @param name
-		 */
-
-- private: Utilizar comentários de modo a não ser gerado pelo javadoc, seguindo o exemplo.
-		/*
-
-		*/
-
-Variáveis
-
-## 6. Referências
+## Referências
 
 * http://sim.di.uminho.pt/disciplinas/poo/0809/GUIA_ESTILO_JAVA.pdf
 * http://www.oracle.com/technetwork/java/codeconvtoc-136057.html
