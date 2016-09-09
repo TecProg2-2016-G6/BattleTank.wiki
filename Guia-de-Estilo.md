@@ -1,17 +1,27 @@
-**Linguagem do programa:** Java
+# Universidade de Brasília - Campus Gama
 
-**IDE:** Eclipse
+ **Project Language**: Java
 
-**Cabeçalho:** Toda classe deve conter um cabeçalho com as seguintes informações:
+ **IDE:** Eclipse
+
+#Cabeçalho
+
+ Toda classe deve conter um cabeçalho com as seguintes informações:
 
 
-**Comentários:** Os comentários com mais de uma linha devem ser utilizados no padrão /** ... */
+#Comentários: 
 
-        Exemplo:
+Para os comentários com mais de uma linha devem ser utilizados no padrão:
+```
+ /** 
+   *...
+ */
+```   
+     Exemplo:
 		/**
-		File: VehicleOwner.java
-		Purpose: Maintain Vehicle owner's data
-		*/
+		  *File: VehicleOwner.java
+		  *Purpose: Maintain Vehicle owner's data
+		  */
 
 Os comentários com apenas uma linha, ou que sejam curtos, podem utilizar o formato a seguir:
 	
