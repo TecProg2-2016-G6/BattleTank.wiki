@@ -13,11 +13,7 @@
  **IDE**: Eclipse
 
 
-
-# Style Sheet
-
-
-## Members:
+## Team:
 
 **Anna Larissa Martins** - 130015857
 
