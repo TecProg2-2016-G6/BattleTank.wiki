@@ -66,36 +66,36 @@
 # 1. Objective:
 
 
-That style sheet have the objective to standardize all and any form of code on the project, whether in form of code or comments
+This stylesheet has the purpose of standardizing all and any form of code on the project, including the pattern for comments.
 
 # 2. Naming Files:
-* File names must be written in English. Should be meaningful and simple names.
-* The name of the test classes should be "Test" followed by the name of the test class.
+* File names must be written in English. They have to be meaningful and simple.
+* Names for test classes should be "Test" followed by the name of the class.
 * The order of statements in the file will be:
-1 - File Initial Comment
-2 - Package
-3 - Imports
-4 - Class
-5 - Methods
+1 - Header, which is an initial comment 
+2 - Package 
+3 - Imports 
+4 - Class 
+5 - Methods 
 
 # 3. Code Comments:
 
-* The comments should be write always above the expression, which refers to;
+* The comments must always be writen above the expression it is referring to.
 
 ### Incorrect example:
 
 ``` java
-findCentre();
-// Find centre of the model in world coordinate.
+findCenter();
+// Finds the center of the model in world coordinate.
 ```
 ### Correct example:
 
 ``` java
-// Find centre of the model in world coordinate.
-findCentre();
+// Finds the center of the model in world coordinate.
+findCenter();
 ```
 
-* Alls comments should start with uppercase and finish with full stop;
+* Alls comments must start with uppercase and finish with full stop;
 
 ### Incorrect example:
 
@@ -110,8 +110,8 @@ findCentre();
 ```
 
 
-* The comments in block (more than one line) should be write on the begin with "```/*```" and end with "```*/```";
-* The beginning of each line should be the operator "```*```";
+* The comments in block (more than one line) must be writen starting with "```/*```" and ending with "```*/```";
+* There must be, at the beginning of each line, the operator "```*```";
 
 ### Incorrect example:
 
