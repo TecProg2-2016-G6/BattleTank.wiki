@@ -80,7 +80,7 @@ This stylesheet has the purpose of standardizing all and any form of code on the
 
 # 3. Code Comments:
 
-* The comments must always be writen above the expression it is referring to.
+* Comments must always be written above the expression it is referring to.
 
 ### Incorrect example:
 
@@ -95,7 +95,7 @@ findCenter();
 findCenter();
 ```
 
-* Alls comments must start with uppercase and finish with full stop;
+* Every comment must start with uppercase and finish with full stop;
 
 ### Incorrect example:
 
@@ -133,17 +133,17 @@ findCenter();
 
 ### Incorrect Exemples:
 ```java
-/* Find centre of the model in world coordinate. */
+/* Find center of the model in world coordinate. */
 ```
 
 ### Correct comments Examples:
 ```java
-// Find centre of the model in world coordinate.
+// Find center of the model in world coordinate.
 ```
 
-* The Comments always should be aligned with the instruction, which refers to.
+* Comments must always aligned with the instruction it is referring to.
 
-* The JavaDoc comments respect the same rules as normal comments.
+* JavaDoc comments respect the same rules as normal comments.
 
 ### Comments Exemples:
 ```java
@@ -167,7 +167,7 @@ findCenter();
 ```
 
 * Every class must have a header.
-* The header should follow the example model.
+* The header must follow the example below.
 
 ### Header Example:
 ```java
@@ -191,8 +191,8 @@ findCenter();
 
 # 4. Variables:
 
-* The variables should be declared on that order: 1ª - ```public```, 2ª - ```protected``` and 3ª - ```private```;
-* The variables must be declared at the time of its use. The variables must be declared as late as possible.
+* Variables must be declared on the following order: 1st - ```public```, 2nd - ```protected``` and 3rd - ```private```;
+* Variables must be declared at the time of its use. They ought to be declared as late as possible.
 
 ### Correct example:
 ```java
@@ -201,15 +201,16 @@ for (int index = 0; index < body.length; index++) {
 ....
 }  
 ```
-* In this case , the variable has been declared within the 'for' , and was immediately used.+
-* Should be evited the change or conversion of the type of variable;
+* In this case, the variable has been declared within the 'for' , and was immediately used.
+* The change or conversion of the type of variable must be avoided;
 
 ### Incorrect example:
 
 ``` java
 short color = (short) ((int) r << 10 | (int) g << 5 | (int) b);
 ```
-* The variables should start after the declaration;
+* Variables must be initialized right after the declaration, at the same line;
+* They have to be always initialized with a starting value;
 
 ### Correct example:
 
@@ -243,9 +244,9 @@ private boolean forward, aimRight;
 ### Correct example:
 
 ```java
-// Exemple does not belong to the code
-private int randomNumberForGenerateTheObstaclesOfCoordenatesInMap = 0;
-private int randomNumberForGenerateTheTanksOfCoordenatesInMap = 0;
+// The example does not belong to the code
+private int randomNumberForGeneratingTheObstaclesOfCoordenatesInMap = 0;
+private int randomNumberForGeneratingTheTanksOfCoordenatesInMap = 0;
 ```
 
 ### Incorrect example:
@@ -255,7 +256,7 @@ private int randomNumber1 = 0;
 private int randomNumber2 = 0;
 ```
 
-* Compost names should be write if the firts name in lowercase and the firts letter of seconde name in uppercase;
+* Compost names should be written with the first letter of the first name in lowercase and the first letter of the second name in uppercase;
 
 ### Correct example:
 
@@ -269,7 +270,7 @@ private int bodyAngle = 0;
 public static double old_X;
 ```
 
-* Const Varibles: They must be declared with capital letters and separated by Underline;
+* Constants must be declared with capital letters and separated by underscore;
 
 ### Correct example:
 
@@ -287,14 +288,14 @@ public static final int Z_length = 475;
 private static final long serialVersionUID = 1L;
 ```
 
-* Const Varibles: the const variables should be used to replace values which do not exchange;
+* Constants must be used to replace values which do not change at all;
 
 
 # 5. Classes:
 
-* All classes should contain documentation ```javaDoc```;
+* All classes must contain documentation ```javaDoc```;
 
-* should write following the model ```UpperCamelCase``` where the word starts with lowercase letters, and each new word begins with capital letter and followed by lowercase letters with no space between them;
+* Classes names must be written according to the following model: ```UpperCamelCase```;
 
 ### Correct example:
 ```java
@@ -307,14 +308,14 @@ public class RocketTail extends SolidObject {
 
 ### Incorrect example:
 ```java
-// Exemple does not belong to the code
-public class Rockettail extends SolidObject {
+// Example does not belong to the code
+public class Rockettail extends solidObject {
 
 }
 
 ```
 
-* All classes should contain a constructor method;
+* All classes must contain a constructor method;
 
 ### Example:
 ```java
